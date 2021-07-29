@@ -1,0 +1,1 @@
+Looking to [Shared Accommodation Toronto](https://www.soulrooms.com/find-roommates-in-toronto)? Soul Rooms is your one-stop destination to explore some world-class rooms for rent for couples in Scarborough. We provide you with deluxe and cost-effective rooms that can be quite comfortable for you and your partner. Refer to our website to get your desired room in Toronto.
